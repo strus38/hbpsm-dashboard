@@ -1,7 +1,7 @@
 {
  "format": "hbpsm-public",
  "v": 1,
- "genere": "2026-11-29 15:11",
+ "genere": "2026-11-29 23:09",
  "club": "HB PAYS DE ST MARCELLIN",
  "club_court": "HBPSM",
  "saison": "2026-2027",
@@ -22,69 +22,79 @@
   "poule": "71",
   "coupe": null,
   "tour": null,
-  "p_victoire": 53,
-  "enjeu": 5,
+  "p_victoire": 51,
+  "enjeu": 4,
   "cle": false,
-  "rang_adv": 3
+  "rang_adv": 2
  },
  "adversaire": {
   "equipe": "HB TAIN VION TOURNON 2",
   "poule": "71",
-  "j": 3,
-  "bp_moy": 33.7,
-  "bc_moy": 25.0,
+  "j": 4,
+  "bp_moy": 32.8,
+  "bc_moy": 24.8,
   "forme": [
+   "V",
    "V",
    "V",
    "V"
   ],
-  "mt1_bp": 17.0,
-  "mt2_bp": 16.7,
-  "mt1_bc": 11.7,
-  "mt2_bc": 13.3,
-  "deux_min_moy": 1.3,
-  "jaunes_moy": 2.0,
+  "mt1_bp": 16.5,
+  "mt2_bp": 16.2,
+  "mt1_bc": 10.5,
+  "mt2_bc": 14.2,
+  "deux_min_moy": 2.2,
+  "jaunes_moy": 1.5,
   "rouges": 0,
-  "arrets_pct": 34,
+  "arrets_pct": 37,
   "periodes_bp": [
-   6.7,
-   4.7,
-   5.3,
-   5.3,
-   4.7,
-   7.0
+   6.2,
+   4.8,
+   5.2,
+   5.5,
+   4.2,
+   6.8
   ],
   "periodes_bc": [
-   3.7,
-   4.7,
-   3.3,
-   4.0,
-   3.3,
-   6.0
+   3.5,
+   4.2,
+   2.8,
+   4.2,
+   3.8,
+   6.2
   ],
   "plan": "rigueur",
-  "plan_raison": "Attaque adverse forte (33,7 buts/match, médiane 28,2) : priorité à la discipline et à l'impact collectif.",
+  "plan_raison": "Attaque adverse forte (32,8 buts/match, médiane 28,2) : priorité à la discipline et à l'impact collectif.",
   "niveau": null,
   "poule_libelle": null,
   "forfait": null,
   "buteurs": [
    {
     "num": 69,
-    "buts": 25,
-    "pen": 4,
-    "m": 3,
-    "moy": 8.3,
-    "tirs": 40,
-    "reussite": 62
+    "buts": 33,
+    "pen": 5,
+    "m": 4,
+    "moy": 8.2,
+    "tirs": 56,
+    "reussite": 59
+   },
+   {
+    "num": 7,
+    "buts": 13,
+    "pen": 0,
+    "m": 2,
+    "moy": 6.5,
+    "tirs": 25,
+    "reussite": 52
    },
    {
     "num": 24,
-    "buts": 10,
+    "buts": 12,
     "pen": 0,
-    "m": 3,
-    "moy": 3.3,
-    "tirs": 12,
-    "reussite": 83
+    "m": 4,
+    "moy": 3.0,
+    "tirs": 18,
+    "reussite": 67
    },
    {
     "num": 13,
@@ -96,39 +106,30 @@
     "reussite": 60
    },
    {
-    "num": 10,
+    "num": 11,
     "buts": 9,
     "pen": 0,
-    "m": 2,
-    "moy": 4.5,
-    "tirs": 10,
-    "reussite": 90
-   },
-   {
-    "num": 40,
-    "buts": 8,
-    "pen": 0,
-    "m": 2,
-    "moy": 4.0,
-    "tirs": 10,
-    "reussite": 80
+    "m": 4,
+    "moy": 2.2,
+    "tirs": 11,
+    "reussite": 82
    }
   ],
   "gardiens": [
    {
-    "num": 68,
-    "m": 2,
-    "arrets": 16,
-    "pris": 18,
-    "pct": 47,
+    "num": 21,
+    "m": 3,
+    "arrets": 25,
+    "pris": 37,
+    "pct": 40,
     "estime": true
    },
    {
-    "num": 21,
-    "m": 2,
-    "arrets": 12,
-    "pris": 26,
-    "pct": 32,
+    "num": 68,
+    "m": 3,
+    "arrets": 21,
+    "pris": 31,
+    "pct": 40,
     "estime": true
    },
    {
@@ -179,8 +180,8 @@
     }
    ],
    "continuite": {
-    "deja": 12,
-    "sur": 18
+    "deja": 13,
+    "sur": 19
    },
    "feuilles": 20,
    "buteurs": [
@@ -203,14 +204,14 @@
   },
   "origines": {
    "saison": "2025-2026",
-   "vus": 18,
-   "retrouves": 13,
+   "vus": 19,
+   "retrouves": 14,
    "equipes": [
     {
      "equipe": "HB TAIN VION TOURNON 2",
      "niveau": 0,
      "division": "2e division",
-     "joueurs": 11
+     "joueurs": 12
     },
     {
      "equipe": "HB TAIN VION TOURNON 3",
@@ -412,13 +413,13 @@
   "rang": 1,
   "pts": 12,
   "restants": 8,
-  "proba": 97,
+  "proba": 98,
   "proba_tout": 100,
   "rangs": [
-   76.5,
-   20.5,
-   2.4,
-   0.5,
+   72.2,
+   25.6,
+   1.6,
+   0.3,
    0.1,
    0.0,
    0.0
@@ -433,10 +434,10 @@
     "provisoire": false,
     "adversaire": "HB TAIN VION TOURNON 2",
     "domicile": false,
-    "p_victoire": 53,
-    "enjeu": 5,
+    "p_victoire": 51,
+    "enjeu": 4,
     "cle": false,
-    "rang_adv": 3
+    "rang_adv": 2
    },
    {
     "journee": 7,
@@ -446,8 +447,8 @@
     "provisoire": false,
     "adversaire": "BIEVRE HANDBALL",
     "domicile": true,
-    "p_victoire": 83,
-    "enjeu": 10,
+    "p_victoire": 86,
+    "enjeu": 8,
     "cle": true,
     "rang_adv": 6
    },
@@ -473,7 +474,7 @@
     "adversaire": "P16M DIV- SABLONS RHODIA SAINT MAURICE",
     "domicile": true,
     "p_victoire": 87,
-    "enjeu": 8,
+    "enjeu": 6,
     "cle": true,
     "rang_adv": 4
    },
@@ -485,10 +486,10 @@
     "provisoire": true,
     "adversaire": "HBC ST DONAT",
     "domicile": false,
-    "p_victoire": 75,
-    "enjeu": 7,
+    "p_victoire": 74,
+    "enjeu": 5,
     "cle": false,
-    "rang_adv": 2
+    "rang_adv": 3
    },
    {
     "journee": 11,
@@ -499,7 +500,7 @@
     "adversaire": "P16M RTE - NORD DROME HANDBALL 2",
     "domicile": true,
     "p_victoire": 94,
-    "enjeu": 9,
+    "enjeu": 6,
     "cle": true,
     "rang_adv": 5
    },
@@ -512,9 +513,9 @@
     "adversaire": "HB TAIN VION TOURNON 2",
     "domicile": true,
     "p_victoire": 75,
-    "enjeu": 8,
+    "enjeu": 5,
     "cle": false,
-    "rang_adv": 3
+    "rang_adv": 2
    },
    {
     "journee": 14,
@@ -524,7 +525,7 @@
     "provisoire": true,
     "adversaire": "BIEVRE HANDBALL",
     "domicile": false,
-    "p_victoire": 65,
+    "p_victoire": 69,
     "enjeu": 6,
     "cle": false,
     "rang_adv": 6
@@ -554,6 +555,25 @@
    },
    {
     "rang": 2,
+    "equipe": "HB TAIN VION TOURNON 2",
+    "pts": 12,
+    "j": 4,
+    "v": 4,
+    "n": 0,
+    "d": 0,
+    "bp": 131,
+    "bc": 99,
+    "diff": 32,
+    "forme": [
+     "V",
+     "V",
+     "V",
+     "V"
+    ],
+    "forfait": null
+   },
+   {
+    "rang": 3,
     "equipe": "HBC ST DONAT",
     "pts": 10,
     "j": 5,
@@ -569,24 +589,6 @@
      "D",
      "V",
      "N"
-    ],
-    "forfait": null
-   },
-   {
-    "rang": 3,
-    "equipe": "HB TAIN VION TOURNON 2",
-    "pts": 9,
-    "j": 3,
-    "v": 3,
-    "n": 0,
-    "d": 0,
-    "bp": 101,
-    "bc": 75,
-    "diff": 26,
-    "forme": [
-     "V",
-     "V",
-     "V"
     ],
     "forfait": null
    },
@@ -632,16 +634,17 @@
    {
     "rang": 6,
     "equipe": "BIEVRE HANDBALL",
-    "pts": 5,
-    "j": 3,
+    "pts": 6,
+    "j": 4,
     "v": 1,
     "n": 0,
-    "d": 2,
-    "bp": 83,
-    "bc": 77,
-    "diff": 6,
+    "d": 3,
+    "bp": 107,
+    "bc": 107,
+    "diff": 0,
     "forme": [
      "V",
+     "D",
      "D",
      "D"
     ],
@@ -670,18 +673,19 @@
   "72": [
    {
     "rang": 1,
-    "equipe": "HANDBALL CLUB PONTOIS",
-    "pts": 11,
-    "j": 4,
-    "v": 3,
+    "equipe": "RC DOMENE",
+    "pts": 14,
+    "j": 5,
+    "v": 4,
     "n": 1,
     "d": 0,
-    "bp": 131,
-    "bc": 101,
-    "diff": 30,
+    "bp": 162,
+    "bc": 127,
+    "diff": 35,
     "forme": [
      "V",
      "N",
+     "V",
      "V",
      "V"
     ],
@@ -689,18 +693,19 @@
    },
    {
     "rang": 2,
-    "equipe": "RC DOMENE",
-    "pts": 11,
-    "j": 4,
-    "v": 3,
+    "equipe": "HANDBALL CLUB PONTOIS",
+    "pts": 14,
+    "j": 5,
+    "v": 4,
     "n": 1,
     "d": 0,
-    "bp": 125,
-    "bc": 100,
-    "diff": 25,
+    "bp": 159,
+    "bc": 125,
+    "diff": 34,
     "forme": [
      "V",
      "N",
+     "V",
      "V",
      "V"
     ],
@@ -729,18 +734,19 @@
    {
     "rang": 4,
     "equipe": "P16M DIV - DRAC ISERE 38 HANDBALL- 1",
-    "pts": 9,
-    "j": 3,
+    "pts": 10,
+    "j": 4,
     "v": 3,
     "n": 0,
-    "d": 0,
-    "bp": 99,
-    "bc": 69,
-    "diff": 30,
+    "d": 1,
+    "bp": 126,
+    "bc": 106,
+    "diff": 20,
     "forme": [
      "V",
      "V",
-     "V"
+     "V",
+     "D"
     ],
     "forfait": null
    },
@@ -806,15 +812,16 @@
    {
     "rang": 8,
     "equipe": "ISLE D'ABEAU SG3",
-    "pts": 2,
-    "j": 2,
+    "pts": 3,
+    "j": 3,
     "v": 0,
     "n": 0,
-    "d": 2,
-    "bp": 50,
-    "bc": 61,
-    "diff": -11,
+    "d": 3,
+    "bp": 74,
+    "bc": 89,
+    "diff": -15,
     "forme": [
+     "D",
      "D",
      "D"
     ],
@@ -823,6 +830,33 @@
   ]
  },
  "resultats": [
+  {
+   "poule": "72",
+   "journee": 5,
+   "date": "2026-11-29T16:00",
+   "dom": "ISLE D'ABEAU SG3",
+   "ext": "HANDBALL CLUB PONTOIS",
+   "sd": 24,
+   "se": 28
+  },
+  {
+   "poule": "71",
+   "journee": 5,
+   "date": "2026-11-29T14:00",
+   "dom": "BIEVRE HANDBALL",
+   "ext": "HB TAIN VION TOURNON 2",
+   "sd": 24,
+   "se": 30
+  },
+  {
+   "poule": "72",
+   "journee": 5,
+   "date": "2026-11-28T20:00",
+   "dom": "P16M DIV - DRAC ISERE 38 HANDBALL- 1",
+   "ext": "RC DOMENE",
+   "sd": 27,
+   "se": 37
+  },
   {
    "poule": "72",
    "journee": 5,
@@ -939,33 +973,6 @@
    "ext": "HBC ST DONAT",
    "sd": 36,
    "se": 23
-  },
-  {
-   "poule": "72",
-   "journee": 3,
-   "date": "2026-11-07T21:00",
-   "dom": "MEYLAN HANDBALL 2",
-   "ext": "HANDBALL CLUB PONTOIS",
-   "sd": 24,
-   "se": 35
-  },
-  {
-   "poule": "71",
-   "journee": 3,
-   "date": "2026-11-07T20:00",
-   "dom": "HBC PILAT-2",
-   "ext": "P16M DIV- SABLONS RHODIA SAINT MAURICE",
-   "sd": 24,
-   "se": 34
-  },
-  {
-   "poule": "72",
-   "journee": 3,
-   "date": "2026-11-07T20:00",
-   "dom": "P16M RTE - ENTENTE CHIRENS-COUBLEVIE",
-   "ext": "P16M DIV - DRAC ISERE 38 HANDBALL- 1",
-   "sd": 27,
-   "se": 30
   }
  ],
  "axes": [
