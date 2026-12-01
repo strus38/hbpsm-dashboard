@@ -1,11 +1,11 @@
 {
  "format": "hbpsm-manifeste",
  "v": 1,
- "maj": "2026-11-30T16:51:38Z",
- "empreinte": "4d1cee292ba6959dc280389d907edcc03d949ddaa62fe1aa840b39d107f7aa8e",
+ "maj": "2026-12-01T07:43:31Z",
+ "empreinte": "bf1ab29624707e6e28ec73e73681fdd9ea3ad494303fb0f540eecdeef36c04dc",
  "app": "37cd49ba4dba",
  "historique": "b3bb6c1161ab2b5dd4a01fa4fbba6de3c8ca78f6719290fab4fa36b28f26c89a",
- "collecte": "2026-11-30T16:51:03Z",
+ "collecte": "2026-12-01T07:43:01Z",
  "apport": {
   "resultats": 0,
   "feuilles": 0
