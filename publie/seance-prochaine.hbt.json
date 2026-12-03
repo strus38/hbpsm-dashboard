@@ -1,12 +1,12 @@
 {
  "format": "handball-training",
  "version": 3,
- "exporteLe": "2026-12-01T23:45:25.000Z",
+ "exporteLe": "2026-12-03T04:52:11.000Z",
  "application": "hbpsm-dashboard",
  "contenu": {
   "type": "seance",
   "seance": {
-   "id": "tableau-de-bord-2026-12-02",
+   "id": "tableau-de-bord-2026-12-03",
    "titre": "Préparer HB TAIN VION TOURNON 2",
    "date": "2026-12-04",
    "equipe": "Seniors garçons",
@@ -18,8 +18,8 @@
    "retour": "",
    "retourEcritLe": "",
    "exercices": [],
-   "creeLe": "2026-12-01T23:45:25.000Z",
-   "modifieLe": "2026-12-01T23:45:25.000Z"
+   "creeLe": "2026-12-03T04:52:11.000Z",
+   "modifieLe": "2026-12-03T04:52:11.000Z"
   }
  }
 }
