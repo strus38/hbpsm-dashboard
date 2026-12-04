@@ -1,14 +1,14 @@
 {
  "format": "handball-training",
  "version": 3,
- "exporteLe": "2026-12-03T04:52:11.000Z",
+ "exporteLe": "2026-12-04T05:53:09.000Z",
  "application": "hbpsm-dashboard",
  "contenu": {
   "type": "seance",
   "seance": {
-   "id": "tableau-de-bord-2026-12-03",
+   "id": "tableau-de-bord-2026-12-04",
    "titre": "Préparer HB TAIN VION TOURNON 2",
-   "date": "2026-12-04",
+   "date": "2026-12-08",
    "equipe": "Seniors garçons",
    "categorieAge": "+18 ans",
    "objectifSeance": "Avant HB TAIN VION TOURNON 2 (journée 6, dim. 6 déc., à l’extérieur). 1) Tenir la deuxième mi-temps [Préparation physique] : Écart de 5,8 en première mi-temps, 3,6 en seconde. Adversaire : 32,8 buts marqués et 24,8 encaissés par match ; à surveiller : n° 69 (8,2 buts/match), n° 7 (6,5 buts/match).",
@@ -18,8 +18,8 @@
    "retour": "",
    "retourEcritLe": "",
    "exercices": [],
-   "creeLe": "2026-12-03T04:52:11.000Z",
-   "modifieLe": "2026-12-03T04:52:11.000Z"
+   "creeLe": "2026-12-04T05:53:09.000Z",
+   "modifieLe": "2026-12-04T05:53:09.000Z"
   }
  }
 }
