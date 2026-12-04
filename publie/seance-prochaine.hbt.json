@@ -1,7 +1,7 @@
 {
  "format": "handball-training",
  "version": 3,
- "exporteLe": "2026-12-04T05:53:09.000Z",
+ "exporteLe": "2026-12-04T19:42:42.000Z",
  "application": "hbpsm-dashboard",
  "contenu": {
   "type": "seance",
@@ -18,8 +18,8 @@
    "retour": "",
    "retourEcritLe": "",
    "exercices": [],
-   "creeLe": "2026-12-04T05:53:09.000Z",
-   "modifieLe": "2026-12-04T05:53:09.000Z"
+   "creeLe": "2026-12-04T19:42:42.000Z",
+   "modifieLe": "2026-12-04T19:42:42.000Z"
   }
  }
 }
