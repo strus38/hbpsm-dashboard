@@ -1,7 +1,7 @@
 {
  "format": "hbpsm-public",
  "v": 1,
- "genere": "2026-12-06 00:10",
+ "genere": "2026-12-06 15:21",
  "club": "HB PAYS DE ST MARCELLIN",
  "club_court": "HBPSM",
  "saison": "2026-2027",
@@ -64,7 +64,7 @@
    6.2
   ],
   "plan": "rigueur",
-  "plan_raison": "Attaque adverse forte (32,8 buts/match, médiane 28,8) : priorité à la discipline et à l'impact collectif.",
+  "plan_raison": "Attaque adverse forte (32,8 buts/match, médiane 27,8) : priorité à la discipline et à l'impact collectif.",
   "niveau": null,
   "poule_libelle": null,
   "forfait": null,
@@ -260,7 +260,7 @@
    4.8
   ],
   "plan": "rigueur",
-  "plan_raison": "Attaque adverse forte (34,5 buts/match, médiane 28,8) : priorité à la discipline et à l'impact collectif.",
+  "plan_raison": "Attaque adverse forte (34,5 buts/match, médiane 27,8) : priorité à la discipline et à l'impact collectif.",
   "niveau": null,
   "poule_libelle": null,
   "forfait": null,
@@ -777,16 +777,35 @@
    {
     "rang": 6,
     "equipe": "P16M RTE - ENTENTE CHIRENS-COUBLEVIE",
-    "pts": 7,
-    "j": 5,
+    "pts": 8,
+    "j": 6,
     "v": 1,
     "n": 0,
-    "d": 4,
-    "bp": 144,
-    "bc": 171,
-    "diff": -27,
+    "d": 5,
+    "bp": 154,
+    "bc": 208,
+    "diff": -54,
     "forme": [
      "D",
+     "D",
+     "D",
+     "V",
+     "D"
+    ],
+    "forfait": null
+   },
+   {
+    "rang": 7,
+    "equipe": "ISLE D'ABEAU SG3",
+    "pts": 6,
+    "j": 4,
+    "v": 1,
+    "n": 0,
+    "d": 3,
+    "bp": 111,
+    "bc": 99,
+    "diff": 12,
+    "forme": [
      "D",
      "D",
      "D",
@@ -795,7 +814,7 @@
     "forfait": null
    },
    {
-    "rang": 7,
+    "rang": 8,
     "equipe": "HAND BIEVRE TERRES FROIDES",
     "pts": 4,
     "j": 4,
@@ -812,28 +831,19 @@
      "D"
     ],
     "forfait": null
-   },
-   {
-    "rang": 8,
-    "equipe": "ISLE D'ABEAU SG3",
-    "pts": 3,
-    "j": 3,
-    "v": 0,
-    "n": 0,
-    "d": 3,
-    "bp": 74,
-    "bc": 89,
-    "diff": -15,
-    "forme": [
-     "D",
-     "D",
-     "D"
-    ],
-    "forfait": null
    }
   ]
  },
  "resultats": [
+  {
+   "poule": "72",
+   "journee": 6,
+   "date": "2026-12-06T11:00",
+   "dom": "ISLE D'ABEAU SG3",
+   "ext": "P16M RTE - ENTENTE CHIRENS-COUBLEVIE",
+   "sd": 37,
+   "se": 10
+  },
   {
    "poule": "71",
    "journee": 6,
@@ -968,15 +978,6 @@
    "ext": "P16M DIV- SABLONS RHODIA SAINT MAURICE",
    "sd": 30,
    "se": 27
-  },
-  {
-   "poule": "72",
-   "journee": 4,
-   "date": "2026-11-14T19:00",
-   "dom": "HANDBALL CLUB PONTOIS",
-   "ext": "P16M RTE - ENTENTE CHIRENS-COUBLEVIE",
-   "sd": 33,
-   "se": 25
   }
  ],
  "axes": [
