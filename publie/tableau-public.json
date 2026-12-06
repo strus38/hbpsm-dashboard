@@ -1,7 +1,7 @@
 {
  "format": "hbpsm-public",
  "v": 1,
- "genere": "2026-12-06 18:32",
+ "genere": "2026-12-06 23:22",
  "club": "HB PAYS DE ST MARCELLIN",
  "club_court": "HBPSM",
  "saison": "2026-2027",
@@ -653,6 +653,26 @@
   "72": [
    {
     "rang": 1,
+    "equipe": "RC DOMENE",
+    "pts": 17,
+    "j": 6,
+    "v": 5,
+    "n": 1,
+    "d": 0,
+    "bp": 195,
+    "bc": 146,
+    "diff": 49,
+    "forme": [
+     "N",
+     "V",
+     "V",
+     "V",
+     "V"
+    ],
+    "forfait": null
+   },
+   {
+    "rang": 2,
     "equipe": "HANDBALL CLUB PONTOIS",
     "pts": 17,
     "j": 6,
@@ -665,26 +685,6 @@
     "forme": [
      "N",
      "V",
-     "V",
-     "V",
-     "V"
-    ],
-    "forfait": null
-   },
-   {
-    "rang": 2,
-    "equipe": "RC DOMENE",
-    "pts": 14,
-    "j": 5,
-    "v": 4,
-    "n": 1,
-    "d": 0,
-    "bp": 162,
-    "bc": 127,
-    "diff": 35,
-    "forme": [
-     "V",
-     "N",
      "V",
      "V",
      "V"
@@ -793,15 +793,16 @@
    {
     "rang": 8,
     "equipe": "HAND BIEVRE TERRES FROIDES",
-    "pts": 4,
-    "j": 4,
+    "pts": 5,
+    "j": 5,
     "v": 0,
     "n": 0,
-    "d": 4,
-    "bp": 94,
-    "bc": 154,
-    "diff": -60,
+    "d": 5,
+    "bp": 113,
+    "bc": 187,
+    "diff": -74,
     "forme": [
+     "D",
      "D",
      "D",
      "D",
@@ -812,6 +813,15 @@
   ]
  },
  "resultats": [
+  {
+   "poule": "72",
+   "journee": 6,
+   "date": "2026-12-06T16:00",
+   "dom": "RC DOMENE",
+   "ext": "HAND BIEVRE TERRES FROIDES",
+   "sd": 33,
+   "se": 19
+  },
   {
    "poule": "71",
    "journee": 6,
@@ -946,15 +956,6 @@
    "ext": "USVIZILLE HB",
    "sd": 36,
    "se": 16
-  },
-  {
-   "poule": "72",
-   "journee": 4,
-   "date": "2026-11-14T20:30",
-   "dom": "HAND BIEVRE TERRES FROIDES",
-   "ext": "P16M DIV - DRAC ISERE 38 HANDBALL- 1",
-   "sd": 22,
-   "se": 40
   }
  ],
  "axes": [
