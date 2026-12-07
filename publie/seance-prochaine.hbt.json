@@ -1,12 +1,12 @@
 {
  "format": "handball-training",
  "version": 3,
- "exporteLe": "2026-12-06T22:22:26.000Z",
+ "exporteLe": "2026-12-07T16:55:26.000Z",
  "application": "hbpsm-dashboard",
  "contenu": {
   "type": "seance",
   "seance": {
-   "id": "tableau-de-bord-2026-12-06",
+   "id": "tableau-de-bord-2026-12-07",
    "titre": "Préparer BIEVRE HANDBALL",
    "date": "2026-12-08",
    "equipe": "Seniors garçons",
@@ -18,8 +18,8 @@
    "retour": "",
    "retourEcritLe": "",
    "exercices": [],
-   "creeLe": "2026-12-06T22:22:26.000Z",
-   "modifieLe": "2026-12-06T22:22:26.000Z"
+   "creeLe": "2026-12-07T16:55:26.000Z",
+   "modifieLe": "2026-12-07T16:55:26.000Z"
   }
  }
 }
