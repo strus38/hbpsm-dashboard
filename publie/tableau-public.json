@@ -1,7 +1,7 @@
 {
  "format": "hbpsm-public",
  "v": 1,
- "genere": "2026-12-09 19:52",
+ "genere": "2026-12-10 21:47",
  "club": "HB PAYS DE ST MARCELLIN",
  "club_court": "HBPSM",
  "saison": "2026-2027",
@@ -404,11 +404,11 @@
   "proba": 96,
   "proba_tout": 100,
   "rangs": [
-   55.0,
-   41.2,
-   2.9,
+   54.8,
+   41.4,
+   3.0,
    0.6,
-   0.2,
+   0.1,
    0.1,
    0.0
   ],
