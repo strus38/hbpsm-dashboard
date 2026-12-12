@@ -1,68 +1,68 @@
 {
  "format": "hbpsm-public",
  "v": 1,
- "genere": "2026-12-11 22:54",
+ "genere": "2026-12-12 21:40",
  "club": "HB PAYS DE ST MARCELLIN",
  "club_court": "HBPSM",
  "saison": "2026-2027",
- "feuilles": 6,
+ "feuilles": 7,
  "prochain": {
-  "id": "2727578",
-  "date": "2026-12-12T19:30",
+  "id": "2727581",
+  "date": "2027-01-09T18:00",
   "provisoire": false,
   "salle": {
-   "nom": "GYMNASE LA SAULAIE",
-   "rue": "AVENUE DE LA SAULAIE",
-   "code_postal": "38160",
-   "ville": "ST MARCELLIN"
+   "nom": "GYMNASE DE MACLAS",
+   "rue": "RUE DE L'ARDECHE",
+   "code_postal": "42520",
+   "ville": "MACLAS"
   },
-  "adversaire": "BIEVRE HANDBALL",
-  "domicile": true,
-  "journee": 7,
+  "adversaire": "HBC PILAT-2",
+  "domicile": false,
+  "journee": 8,
   "poule": "71",
   "coupe": null,
   "tour": null,
-  "p_victoire": 83,
-  "enjeu": 15,
+  "p_victoire": 76,
+  "enjeu": 2,
   "cle": true,
-  "rang_adv": 4
+  "rang_adv": 7
  },
  "adversaire": {
-  "equipe": "BIEVRE HANDBALL",
+  "equipe": "HBC PILAT-2",
   "poule": "71",
-  "j": 5,
-  "bp_moy": 27.4,
-  "bc_moy": 27.2,
+  "j": 6,
+  "bp_moy": 26.0,
+  "bc_moy": 30.0,
   "forme": [
-   "V",
    "D",
    "D",
+   "N",
    "D",
    "V"
   ],
-  "mt1_bp": 12.8,
-  "mt2_bp": 14.6,
-  "mt1_bc": 13.4,
-  "mt2_bc": 13.8,
-  "deux_min_moy": 3.2,
-  "jaunes_moy": 1.0,
+  "mt1_bp": 12.0,
+  "mt2_bp": 14.0,
+  "mt1_bc": 15.0,
+  "mt2_bc": 15.0,
+  "deux_min_moy": 3.7,
+  "jaunes_moy": 1.5,
   "rouges": 0,
-  "arrets_pct": 34,
+  "arrets_pct": 29,
   "periodes_bp": [
-   4.0,
-   5.0,
-   3.8,
-   3.6,
-   5.2,
-   5.8
+   3.7,
+   4.2,
+   4.2,
+   4.3,
+   4.5,
+   5.2
   ],
   "periodes_bc": [
-   5.4,
-   3.4,
-   4.4,
-   5.0,
-   4.6,
-   4.4
+   4.5,
+   4.8,
+   5.5,
+   4.2,
+   5.7,
+   5.3
   ],
   "plan": "equilibre",
   "plan_raison": "Adversaire dans la moyenne des deux poules : pondération équilibrée.",
@@ -71,66 +71,66 @@
   "forfait": null,
   "buteurs": [
    {
-    "num": 7,
-    "buts": 34,
-    "pen": 3,
+    "num": 9,
+    "buts": 24,
+    "pen": 12,
     "m": 5,
-    "moy": 6.8,
-    "tirs": 55,
-    "reussite": 62
+    "moy": 4.8,
+    "tirs": 34,
+    "reussite": 71
    },
    {
     "num": 2,
-    "buts": 26,
-    "pen": 1,
-    "m": 4,
-    "moy": 6.5,
-    "tirs": 52,
-    "reussite": 50
-   },
-   {
-    "num": 8,
-    "buts": 24,
-    "pen": 1,
-    "m": 4,
-    "moy": 6.0,
-    "tirs": 44,
-    "reussite": 55
+    "buts": 13,
+    "pen": 0,
+    "m": 5,
+    "moy": 2.6,
+    "tirs": 22,
+    "reussite": 59
    },
    {
     "num": 11,
-    "buts": 12,
-    "pen": 3,
-    "m": 4,
-    "moy": 3.0,
-    "tirs": 29,
-    "reussite": 41
+    "buts": 13,
+    "pen": 1,
+    "m": 3,
+    "moy": 4.3,
+    "tirs": 21,
+    "reussite": 62
    },
    {
-    "num": 9,
-    "buts": 12,
+    "num": 4,
+    "buts": 11,
     "pen": 0,
-    "m": 5,
-    "moy": 2.4,
-    "tirs": 22,
-    "reussite": 55
+    "m": 6,
+    "moy": 1.8,
+    "tirs": 19,
+    "reussite": 58
+   },
+   {
+    "num": 14,
+    "buts": 11,
+    "pen": 0,
+    "m": 3,
+    "moy": 3.7,
+    "tirs": 25,
+    "reussite": 44
    }
   ],
   "gardiens": [
    {
-    "num": 46,
-    "m": 4,
-    "arrets": 31,
-    "pris": 66,
-    "pct": 32,
+    "num": 17,
+    "m": 6,
+    "arrets": 71,
+    "pris": 177,
+    "pct": 29,
     "estime": true
    },
    {
-    "num": 28,
-    "m": 4,
-    "arrets": 28,
-    "pris": 48,
-    "pct": 37,
+    "num": 27,
+    "m": 1,
+    "arrets": 3,
+    "pris": 3,
+    "pct": 50,
     "estime": true
    }
   ],
@@ -139,72 +139,78 @@
    "niveau": 0,
    "division": "2e division",
    "j": 20,
-   "v": 10,
-   "n": 1,
-   "d": 9,
-   "bp_moy": 31.0,
-   "bc_moy": 29.3,
+   "v": 7,
+   "n": 2,
+   "d": 11,
+   "bp_moy": 26.7,
+   "bc_moy": 26.2,
    "rangs": [
     {
      "poule": "POULE 5A",
-     "rang": 2,
+     "rang": 4,
      "equipes": 8
     },
     {
      "poule": "POULE 5 HAUTE",
-     "rang": 5,
+     "rang": 7,
      "equipes": 8
     }
    ],
    "face_a_face": [
     {
-     "date": "2025-10-12T14:00",
+     "date": "2025-09-27T19:00",
      "phase": "POULE 5A",
-     "dom": true,
-     "score": "25-31",
+     "dom": false,
+     "score": "21-32",
      "res": "D"
     },
     {
-     "date": "2026-02-07T20:00",
+     "date": "2025-12-06T20:00",
      "phase": "POULE 5A",
-     "dom": false,
-     "score": "24-28",
-     "res": "D"
+     "dom": true,
+     "score": "21-21",
+     "res": "N"
     }
    ],
    "continuite": {
-    "deja": 5,
-    "sur": 14
+    "deja": 20,
+    "sur": 27
    },
    "feuilles": 20,
    "buteurs": [
     {
-     "num": 6,
-     "buts": 109,
-     "present": false
-    },
-    {
      "num": 13,
-     "buts": 76,
-     "present": false
+     "buts": 46,
+     "present": true
     },
     {
-     "num": 9,
-     "buts": 56,
-     "present": false
+     "num": 2,
+     "buts": 32,
+     "present": true
+    },
+    {
+     "num": 11,
+     "buts": 30,
+     "present": true
     }
    ]
   },
   "origines": {
    "saison": "2025-2026",
-   "vus": 14,
-   "retrouves": 5,
+   "vus": 27,
+   "retrouves": 19,
    "equipes": [
     {
-     "equipe": "BIEVRE HANDBALL",
+     "equipe": "HBC PILAT 2",
      "niveau": 0,
      "division": "2e division",
-     "joueurs": 5
+     "joueurs": 16
+    },
+    {
+     "equipe": "HBC PILAT 1",
+     "niveau": 0,
+     "division": "2e division",
+     "joueurs": 3
     }
    ]
   },
@@ -213,72 +219,72 @@
  "nous": {
   "equipe": "HB PAYS DE ST MARCELLIN",
   "poule": "71",
-  "j": 5,
-  "bp_moy": 33.4,
-  "bc_moy": 26.4,
+  "j": 6,
+  "bp_moy": 33.8,
+  "bc_moy": 25.2,
   "forme": [
    "V",
    "V",
    "V",
-   "V",
-   "D"
+   "D",
+   "V"
   ],
-  "mt1_bp": 17.6,
-  "mt2_bp": 15.8,
-  "mt1_bc": 12.8,
-  "mt2_bc": 13.6,
-  "deux_min_moy": 3.2,
+  "mt1_bp": 17.8,
+  "mt2_bp": 16.0,
+  "mt1_bc": 12.0,
+  "mt2_bc": 13.2,
+  "deux_min_moy": 2.7,
   "jaunes_moy": 1.2,
   "rouges": 1,
-  "arrets_pct": 34,
+  "arrets_pct": 36,
   "periodes_bp": [
-   5.4,
+   5.5,
    5.8,
-   6.2,
-   5.8,
-   5.4,
-   4.8
+   6.3,
+   5.5,
+   5.7,
+   5.0
   ],
   "periodes_bc": [
+   3.7,
+   3.7,
+   4.7,
+   4.3,
    4.0,
-   3.8,
-   5.0,
-   4.4,
-   4.0,
-   5.2
+   4.8
   ],
   "plan": "rigueur",
-  "plan_raison": "Attaque adverse forte (33,4 buts/match, médiane 27,8) : priorité à la discipline et à l'impact collectif.",
+  "plan_raison": "Attaque adverse forte (33,8 buts/match, médiane 27,6) : priorité à la discipline et à l'impact collectif.",
   "niveau": null,
   "poule_libelle": null,
   "forfait": null,
   "buteurs": [
    {
-    "num": 11,
-    "buts": 30,
-    "pen": 2,
-    "m": 5,
+    "num": 5,
+    "buts": 36,
+    "pen": 5,
+    "m": 6,
     "moy": 6.0,
-    "tirs": 46,
-    "reussite": 65
+    "tirs": 44,
+    "reussite": 82
    },
    {
-    "num": 7,
-    "buts": 29,
-    "pen": 5,
-    "m": 5,
-    "moy": 5.8,
-    "tirs": 37,
-    "reussite": 78
+    "num": 11,
+    "buts": 33,
+    "pen": 2,
+    "m": 6,
+    "moy": 5.5,
+    "tirs": 52,
+    "reussite": 63
    },
    {
     "num": 44,
-    "buts": 23,
-    "pen": 6,
-    "m": 4,
-    "moy": 5.8,
-    "tirs": 42,
-    "reussite": 55
+    "buts": 28,
+    "pen": 7,
+    "m": 5,
+    "moy": 5.6,
+    "tirs": 49,
+    "reussite": 57
    },
    {
     "num": 8,
@@ -290,30 +296,30 @@
     "reussite": 78
    },
    {
-    "num": 10,
-    "buts": 14,
+    "num": 9,
+    "buts": 17,
     "pen": 0,
-    "m": 5,
+    "m": 6,
     "moy": 2.8,
-    "tirs": 21,
-    "reussite": 67
+    "tirs": 23,
+    "reussite": 74
    }
   ],
   "gardiens": [
    {
     "num": 1,
-    "m": 4,
-    "arrets": 22,
-    "pris": 57,
-    "pct": 28,
+    "m": 5,
+    "arrets": 28,
+    "pris": 68,
+    "pct": 29,
     "estime": true
    },
    {
     "num": 16,
-    "m": 3,
-    "arrets": 24,
-    "pris": 47,
-    "pct": 34,
+    "m": 4,
+    "arrets": 34,
+    "pris": 55,
+    "pct": 38,
     "estime": true
    },
    {
@@ -358,7 +364,7 @@
    "face_a_face": [],
    "continuite": {
     "deja": 16,
-    "sur": 20
+    "sur": 21
    },
    "feuilles": 19,
    "buteurs": [
@@ -381,7 +387,7 @@
   },
   "origines": {
    "saison": "2025-2026",
-   "vus": 20,
+   "vus": 21,
    "retrouves": 16,
    "equipes": [
     {
@@ -398,35 +404,22 @@
   "statut": "en_cours",
   "poule": "71",
   "cible": 2,
-  "rang": 2,
-  "pts": 13,
-  "restants": 7,
-  "proba": 96,
+  "rang": 1,
+  "pts": 16,
+  "restants": 6,
+  "proba": 99,
   "proba_tout": 100,
   "rangs": [
-   54.8,
-   41.4,
-   3.0,
+   63.9,
+   35.5,
    0.6,
    0.1,
-   0.1,
+   0.0,
+   0.0,
    0.0
   ],
   "pts_max": 34,
   "matchs": [
-   {
-    "journee": 7,
-    "coupe": null,
-    "tour": null,
-    "date": "2026-12-12T19:30",
-    "provisoire": false,
-    "adversaire": "BIEVRE HANDBALL",
-    "domicile": true,
-    "p_victoire": 83,
-    "enjeu": 15,
-    "cle": true,
-    "rang_adv": 4
-   },
    {
     "journee": 8,
     "coupe": null,
@@ -435,9 +428,9 @@
     "provisoire": false,
     "adversaire": "HBC PILAT-2",
     "domicile": false,
-    "p_victoire": 74,
-    "enjeu": 6,
-    "cle": false,
+    "p_victoire": 76,
+    "enjeu": 2,
+    "cle": true,
     "rang_adv": 7
    },
    {
@@ -448,8 +441,8 @@
     "provisoire": true,
     "adversaire": "P16M DIV- SABLONS RHODIA SAINT MAURICE",
     "domicile": true,
-    "p_victoire": 85,
-    "enjeu": 11,
+    "p_victoire": 87,
+    "enjeu": 4,
     "cle": true,
     "rang_adv": 6
    },
@@ -461,8 +454,8 @@
     "provisoire": true,
     "adversaire": "HBC ST DONAT",
     "domicile": false,
-    "p_victoire": 73,
-    "enjeu": 9,
+    "p_victoire": 77,
+    "enjeu": 2,
     "cle": false,
     "rang_adv": 3
    },
@@ -474,10 +467,10 @@
     "provisoire": true,
     "adversaire": "P16M RTE - NORD DROME HANDBALL 2",
     "domicile": true,
-    "p_victoire": 91,
-    "enjeu": 10,
+    "p_victoire": 93,
+    "enjeu": 3,
     "cle": true,
-    "rang_adv": 5
+    "rang_adv": 4
    },
    {
     "journee": 13,
@@ -487,10 +480,10 @@
     "provisoire": true,
     "adversaire": "HB TAIN VION TOURNON 2",
     "domicile": true,
-    "p_victoire": 71,
-    "enjeu": 7,
+    "p_victoire": 75,
+    "enjeu": 2,
     "cle": false,
-    "rang_adv": 1
+    "rang_adv": 2
    },
    {
     "journee": 14,
@@ -500,10 +493,10 @@
     "provisoire": true,
     "adversaire": "BIEVRE HANDBALL",
     "domicile": false,
-    "p_victoire": 65,
-    "enjeu": 8,
+    "p_victoire": 75,
+    "enjeu": 2,
     "cle": false,
-    "rang_adv": 4
+    "rang_adv": 5
    }
   ]
  },
@@ -511,6 +504,26 @@
   "71": [
    {
     "rang": 1,
+    "equipe": "HB PAYS DE ST MARCELLIN",
+    "pts": 16,
+    "j": 6,
+    "v": 5,
+    "n": 0,
+    "d": 1,
+    "bp": 203,
+    "bc": 151,
+    "diff": 52,
+    "forme": [
+     "V",
+     "V",
+     "V",
+     "D",
+     "V"
+    ],
+    "forfait": null
+   },
+   {
+    "rang": 2,
     "equipe": "HB TAIN VION TOURNON 2",
     "pts": 15,
     "j": 5,
@@ -526,26 +539,6 @@
      "V",
      "V",
      "V"
-    ],
-    "forfait": null
-   },
-   {
-    "rang": 2,
-    "equipe": "HB PAYS DE ST MARCELLIN",
-    "pts": 13,
-    "j": 5,
-    "v": 4,
-    "n": 0,
-    "d": 1,
-    "bp": 167,
-    "bc": 132,
-    "diff": 35,
-    "forme": [
-     "V",
-     "V",
-     "V",
-     "V",
-     "D"
     ],
     "forfait": null
    },
@@ -571,41 +564,41 @@
    },
    {
     "rang": 4,
-    "equipe": "BIEVRE HANDBALL",
-    "pts": 9,
-    "j": 5,
+    "equipe": "P16M RTE - NORD DROME HANDBALL 2",
+    "pts": 10,
+    "j": 6,
     "v": 2,
     "n": 0,
-    "d": 3,
-    "bp": 137,
-    "bc": 136,
-    "diff": 1,
+    "d": 4,
+    "bp": 170,
+    "bc": 188,
+    "diff": -18,
     "forme": [
      "V",
      "D",
      "D",
-     "D",
-     "V"
+     "V",
+     "D"
     ],
     "forfait": null
    },
    {
     "rang": 5,
-    "equipe": "P16M RTE - NORD DROME HANDBALL 2",
-    "pts": 9,
-    "j": 5,
+    "equipe": "BIEVRE HANDBALL",
+    "pts": 10,
+    "j": 6,
     "v": 2,
     "n": 0,
-    "d": 3,
-    "bp": 146,
-    "bc": 161,
-    "diff": -15,
+    "d": 4,
+    "bp": 156,
+    "bc": 172,
+    "diff": -16,
     "forme": [
      "D",
+     "D",
+     "D",
      "V",
-     "D",
-     "D",
-     "V"
+     "D"
     ],
     "forfait": null
    },
@@ -632,20 +625,20 @@
    {
     "rang": 7,
     "equipe": "HBC PILAT-2",
-    "pts": 6,
-    "j": 5,
-    "v": 0,
+    "pts": 9,
+    "j": 6,
+    "v": 1,
     "n": 1,
     "d": 4,
-    "bp": 129,
-    "bc": 156,
-    "diff": -27,
+    "bp": 156,
+    "bc": 180,
+    "diff": -24,
     "forme": [
      "D",
      "D",
-     "D",
      "N",
-     "D"
+     "D",
+     "V"
     ],
     "forfait": null
    }
@@ -653,17 +646,17 @@
   "72": [
    {
     "rang": 1,
-    "equipe": "RC DOMENE",
-    "pts": 17,
-    "j": 6,
-    "v": 5,
+    "equipe": "HANDBALL CLUB PONTOIS",
+    "pts": 20,
+    "j": 7,
+    "v": 6,
     "n": 1,
     "d": 0,
-    "bp": 195,
-    "bc": 146,
-    "diff": 49,
+    "bp": 218,
+    "bc": 175,
+    "diff": 43,
     "forme": [
-     "N",
+     "V",
      "V",
      "V",
      "V",
@@ -673,15 +666,15 @@
    },
    {
     "rang": 2,
-    "equipe": "HANDBALL CLUB PONTOIS",
+    "equipe": "RC DOMENE",
     "pts": 17,
     "j": 6,
     "v": 5,
     "n": 1,
     "d": 0,
-    "bp": 190,
-    "bc": 152,
-    "diff": 38,
+    "bp": 195,
+    "bc": 146,
+    "diff": 49,
     "forme": [
      "N",
      "V",
@@ -714,18 +707,18 @@
    {
     "rang": 4,
     "equipe": "P16M DIV - DRAC ISERE 38 HANDBALL- 1",
-    "pts": 11,
-    "j": 5,
+    "pts": 12,
+    "j": 6,
     "v": 3,
     "n": 0,
-    "d": 2,
-    "bp": 154,
-    "bc": 139,
-    "diff": 15,
+    "d": 3,
+    "bp": 177,
+    "bc": 167,
+    "diff": 10,
     "forme": [
      "V",
      "V",
-     "V",
+     "D",
      "D",
      "D"
     ],
@@ -734,17 +727,17 @@
    {
     "rang": 5,
     "equipe": "USVIZILLE HB",
-    "pts": 10,
-    "j": 6,
+    "pts": 11,
+    "j": 7,
     "v": 2,
     "n": 0,
-    "d": 4,
-    "bp": 165,
-    "bc": 171,
-    "diff": -6,
+    "d": 5,
+    "bp": 184,
+    "bc": 196,
+    "diff": -12,
     "forme": [
-     "D",
      "V",
+     "D",
      "D",
      "D",
      "D"
@@ -753,6 +746,26 @@
    },
    {
     "rang": 6,
+    "equipe": "ISLE D'ABEAU SG3",
+    "pts": 9,
+    "j": 5,
+    "v": 2,
+    "n": 0,
+    "d": 3,
+    "bp": 136,
+    "bc": 118,
+    "diff": 18,
+    "forme": [
+     "D",
+     "D",
+     "D",
+     "V",
+     "V"
+    ],
+    "forfait": null
+   },
+   {
+    "rang": 7,
     "equipe": "P16M RTE - ENTENTE CHIRENS-COUBLEVIE",
     "pts": 8,
     "j": 6,
@@ -768,25 +781,6 @@
      "D",
      "V",
      "D"
-    ],
-    "forfait": null
-   },
-   {
-    "rang": 7,
-    "equipe": "ISLE D'ABEAU SG3",
-    "pts": 6,
-    "j": 4,
-    "v": 1,
-    "n": 0,
-    "d": 3,
-    "bp": 111,
-    "bc": 99,
-    "diff": 12,
-    "forme": [
-     "D",
-     "D",
-     "D",
-     "V"
     ],
     "forfait": null
    },
@@ -813,6 +807,42 @@
   ]
  },
  "resultats": [
+  {
+   "poule": "71",
+   "journee": 7,
+   "date": "2026-12-12T19:30",
+   "dom": "HB PAYS DE ST MARCELLIN",
+   "ext": "BIEVRE HANDBALL",
+   "sd": 36,
+   "se": 19
+  },
+  {
+   "poule": "72",
+   "journee": 7,
+   "date": "2026-12-12T19:00",
+   "dom": "USVIZILLE HB",
+   "ext": "ISLE D'ABEAU SG3",
+   "sd": 19,
+   "se": 25
+  },
+  {
+   "poule": "72",
+   "journee": 7,
+   "date": "2026-12-12T19:00",
+   "dom": "P16M DIV - DRAC ISERE 38 HANDBALL- 1",
+   "ext": "HANDBALL CLUB PONTOIS",
+   "sd": 23,
+   "se": 28
+  },
+  {
+   "poule": "71",
+   "journee": 7,
+   "date": "2026-12-12T18:00",
+   "dom": "HBC PILAT-2",
+   "ext": "P16M RTE - NORD DROME HANDBALL 2",
+   "sd": 27,
+   "se": 24
+  },
   {
    "poule": "72",
    "journee": 6,
@@ -920,49 +950,13 @@
    "ext": "P16M RTE - NORD DROME HANDBALL 2",
    "sd": 29,
    "se": 25
-  },
-  {
-   "poule": "72",
-   "journee": 5,
-   "date": "2026-11-28T18:30",
-   "dom": "USVIZILLE HB",
-   "ext": "MEYLAN HANDBALL 2",
-   "sd": 21,
-   "se": 30
-  },
-  {
-   "poule": "71",
-   "journee": 5,
-   "date": "2026-11-28T18:00",
-   "dom": "HBC PILAT-2",
-   "ext": "HBC ST DONAT",
-   "sd": 28,
-   "se": 28
-  },
-  {
-   "poule": "72",
-   "journee": 4,
-   "date": "2026-11-14T21:00",
-   "dom": "MEYLAN HANDBALL 2",
-   "ext": "ISLE D'ABEAU SG3",
-   "sd": 32,
-   "se": 23
-  },
-  {
-   "poule": "72",
-   "journee": 4,
-   "date": "2026-11-14T21:00",
-   "dom": "RC DOMENE",
-   "ext": "USVIZILLE HB",
-   "sd": 36,
-   "se": 16
   }
  ],
  "axes": [
   {
    "titre": "Tenir la deuxième mi-temps",
    "libelle": "Préparation physique",
-   "constat": "Écart de 4,8 en première mi-temps, 2,2 en seconde."
+   "constat": "Écart de 5,8 en première mi-temps, 2,8 en seconde."
   }
  ],
  "logos": {

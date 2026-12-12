@@ -1,25 +1,25 @@
 {
  "format": "handball-training",
  "version": 3,
- "exporteLe": "2026-12-11T21:54:52.000Z",
+ "exporteLe": "2026-12-12T20:40:05.000Z",
  "application": "hbpsm-dashboard",
  "contenu": {
   "type": "seance",
   "seance": {
-   "id": "tableau-de-bord-2026-12-11",
-   "titre": "Préparer BIEVRE HANDBALL",
+   "id": "tableau-de-bord-2026-12-12",
+   "titre": "Préparer HBC PILAT-2",
    "date": "2026-12-15",
    "equipe": "Seniors garçons",
    "categorieAge": "+18 ans",
-   "objectifSeance": "Avant BIEVRE HANDBALL (journée 7, sam. 12 déc., à domicile). 1) Tenir la deuxième mi-temps [Préparation physique] : Écart de 4,8 en première mi-temps, 2,2 en seconde. Adversaire : 27,4 buts marqués et 27,2 encaissés par match ; à surveiller : n° 7 (6,8 buts/match), n° 2 (6,5 buts/match).",
+   "objectifSeance": "Avant HBC PILAT-2 (journée 8, sam. 9 janv., à l’extérieur). 1) Tenir la deuxième mi-temps [Préparation physique] : Écart de 5,8 en première mi-temps, 2,8 en seconde. Adversaire : 26,0 buts marqués et 30,0 encaissés par match ; à surveiller : n° 9 (4,8 buts/match), n° 2 (2,6 buts/match).",
    "effectifJoueurs": 0,
    "effectifGardiens": 0,
    "espaceDisponible": "",
    "retour": "",
    "retourEcritLe": "",
    "exercices": [],
-   "creeLe": "2026-12-11T21:54:52.000Z",
-   "modifieLe": "2026-12-11T21:54:52.000Z"
+   "creeLe": "2026-12-12T20:40:05.000Z",
+   "modifieLe": "2026-12-12T20:40:05.000Z"
   }
  }
 }
