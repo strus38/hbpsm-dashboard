@@ -1,7 +1,7 @@
 {
  "format": "hbpsm-public",
  "v": 1,
- "genere": "2026-12-12 21:40",
+ "genere": "2026-12-13 20:53",
  "club": "HB PAYS DE ST MARCELLIN",
  "club_court": "HBPSM",
  "saison": "2026-2027",
@@ -22,8 +22,8 @@
   "poule": "71",
   "coupe": null,
   "tour": null,
-  "p_victoire": 76,
-  "enjeu": 2,
+  "p_victoire": 78,
+  "enjeu": 1,
   "cle": true,
   "rang_adv": 7
  },
@@ -254,7 +254,7 @@
    4.8
   ],
   "plan": "rigueur",
-  "plan_raison": "Attaque adverse forte (33,8 buts/match, médiane 27,6) : priorité à la discipline et à l'impact collectif.",
+  "plan_raison": "Attaque adverse forte (33,8 buts/match, médiane 27,2) : priorité à la discipline et à l'impact collectif.",
   "niveau": null,
   "poule_libelle": null,
   "forfait": null,
@@ -404,15 +404,15 @@
   "statut": "en_cours",
   "poule": "71",
   "cible": 2,
-  "rang": 1,
+  "rang": 2,
   "pts": 16,
   "restants": 6,
-  "proba": 99,
+  "proba": 100,
   "proba_tout": 100,
   "rangs": [
-   63.9,
-   35.5,
-   0.6,
+   57.4,
+   42.1,
+   0.5,
    0.1,
    0.0,
    0.0,
@@ -428,8 +428,8 @@
     "provisoire": false,
     "adversaire": "HBC PILAT-2",
     "domicile": false,
-    "p_victoire": 76,
-    "enjeu": 2,
+    "p_victoire": 78,
+    "enjeu": 1,
     "cle": true,
     "rang_adv": 7
    },
@@ -441,8 +441,8 @@
     "provisoire": true,
     "adversaire": "P16M DIV- SABLONS RHODIA SAINT MAURICE",
     "domicile": true,
-    "p_victoire": 87,
-    "enjeu": 4,
+    "p_victoire": 88,
+    "enjeu": 3,
     "cle": true,
     "rang_adv": 6
    },
@@ -467,10 +467,10 @@
     "provisoire": true,
     "adversaire": "P16M RTE - NORD DROME HANDBALL 2",
     "domicile": true,
-    "p_victoire": 93,
+    "p_victoire": 92,
     "enjeu": 3,
     "cle": true,
-    "rang_adv": 4
+    "rang_adv": 5
    },
    {
     "journee": 13,
@@ -483,7 +483,7 @@
     "p_victoire": 75,
     "enjeu": 2,
     "cle": false,
-    "rang_adv": 2
+    "rang_adv": 1
    },
    {
     "journee": 14,
@@ -493,10 +493,10 @@
     "provisoire": true,
     "adversaire": "BIEVRE HANDBALL",
     "domicile": false,
-    "p_victoire": 75,
+    "p_victoire": 76,
     "enjeu": 2,
     "cle": false,
-    "rang_adv": 5
+    "rang_adv": 4
    }
   ]
  },
@@ -504,6 +504,26 @@
   "71": [
    {
     "rang": 1,
+    "equipe": "HB TAIN VION TOURNON 2",
+    "pts": 18,
+    "j": 6,
+    "v": 6,
+    "n": 0,
+    "d": 0,
+    "bp": 190,
+    "bc": 153,
+    "diff": 37,
+    "forme": [
+     "V",
+     "V",
+     "V",
+     "V",
+     "V"
+    ],
+    "forfait": null
+   },
+   {
+    "rang": 2,
     "equipe": "HB PAYS DE ST MARCELLIN",
     "pts": 16,
     "j": 6,
@@ -518,26 +538,6 @@
      "V",
      "V",
      "D",
-     "V"
-    ],
-    "forfait": null
-   },
-   {
-    "rang": 2,
-    "equipe": "HB TAIN VION TOURNON 2",
-    "pts": 15,
-    "j": 5,
-    "v": 5,
-    "n": 0,
-    "d": 0,
-    "bp": 162,
-    "bc": 128,
-    "diff": 34,
-    "forme": [
-     "V",
-     "V",
-     "V",
-     "V",
      "V"
     ],
     "forfait": null
@@ -564,26 +564,6 @@
    },
    {
     "rang": 4,
-    "equipe": "P16M RTE - NORD DROME HANDBALL 2",
-    "pts": 10,
-    "j": 6,
-    "v": 2,
-    "n": 0,
-    "d": 4,
-    "bp": 170,
-    "bc": 188,
-    "diff": -18,
-    "forme": [
-     "V",
-     "D",
-     "D",
-     "V",
-     "D"
-    ],
-    "forfait": null
-   },
-   {
-    "rang": 5,
     "equipe": "BIEVRE HANDBALL",
     "pts": 10,
     "j": 6,
@@ -603,22 +583,42 @@
     "forfait": null
    },
    {
-    "rang": 6,
-    "equipe": "P16M DIV- SABLONS RHODIA SAINT MAURICE",
-    "pts": 9,
-    "j": 5,
+    "rang": 5,
+    "equipe": "P16M RTE - NORD DROME HANDBALL 2",
+    "pts": 10,
+    "j": 6,
     "v": 2,
     "n": 0,
-    "d": 3,
-    "bp": 138,
-    "bc": 145,
-    "diff": -7,
+    "d": 4,
+    "bp": 170,
+    "bc": 188,
+    "diff": -18,
     "forme": [
+     "V",
      "D",
      "D",
      "V",
+     "D"
+    ],
+    "forfait": null
+   },
+   {
+    "rang": 6,
+    "equipe": "P16M DIV- SABLONS RHODIA SAINT MAURICE",
+    "pts": 10,
+    "j": 6,
+    "v": 2,
+    "n": 0,
+    "d": 4,
+    "bp": 163,
+    "bc": 173,
+    "diff": -10,
+    "forme": [
      "D",
-     "V"
+     "V",
+     "D",
+     "V",
+     "D"
     ],
     "forfait": null
    },
@@ -687,17 +687,17 @@
    {
     "rang": 3,
     "equipe": "MEYLAN HANDBALL 2",
-    "pts": 14,
-    "j": 6,
-    "v": 4,
+    "pts": 17,
+    "j": 7,
+    "v": 5,
     "n": 0,
     "d": 2,
-    "bp": 188,
-    "bc": 168,
-    "diff": 20,
+    "bp": 222,
+    "bc": 193,
+    "diff": 29,
     "forme": [
-     "V",
      "D",
+     "V",
      "V",
      "V",
      "V"
@@ -787,14 +787,14 @@
    {
     "rang": 8,
     "equipe": "HAND BIEVRE TERRES FROIDES",
-    "pts": 5,
-    "j": 5,
+    "pts": 6,
+    "j": 6,
     "v": 0,
     "n": 0,
-    "d": 5,
-    "bp": 113,
-    "bc": 187,
-    "diff": -74,
+    "d": 6,
+    "bp": 138,
+    "bc": 221,
+    "diff": -83,
     "forme": [
      "D",
      "D",
@@ -807,6 +807,24 @@
   ]
  },
  "resultats": [
+  {
+   "poule": "71",
+   "journee": 7,
+   "date": "2026-12-13T14:00",
+   "dom": "P16M DIV- SABLONS RHODIA SAINT MAURICE",
+   "ext": "HB TAIN VION TOURNON 2",
+   "sd": 25,
+   "se": 28
+  },
+  {
+   "poule": "72",
+   "journee": 7,
+   "date": "2026-12-12T21:00",
+   "dom": "HAND BIEVRE TERRES FROIDES",
+   "ext": "MEYLAN HANDBALL 2",
+   "sd": 25,
+   "se": 34
+  },
   {
    "poule": "71",
    "journee": 7,
@@ -932,24 +950,6 @@
    "ext": "RC DOMENE",
    "sd": 27,
    "se": 37
-  },
-  {
-   "poule": "72",
-   "journee": 5,
-   "date": "2026-11-28T19:30",
-   "dom": "P16M RTE - ENTENTE CHIRENS-COUBLEVIE",
-   "ext": "HAND BIEVRE TERRES FROIDES",
-   "sd": 41,
-   "se": 25
-  },
-  {
-   "poule": "71",
-   "journee": 5,
-   "date": "2026-11-28T19:00",
-   "dom": "P16M DIV- SABLONS RHODIA SAINT MAURICE",
-   "ext": "P16M RTE - NORD DROME HANDBALL 2",
-   "sd": 29,
-   "se": 25
   }
  ],
  "axes": [
