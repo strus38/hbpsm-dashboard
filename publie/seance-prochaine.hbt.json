@@ -1,14 +1,14 @@
 {
  "format": "handball-training",
  "version": 3,
- "exporteLe": "2026-12-21T21:39:43.000Z",
+ "exporteLe": "2026-12-22T12:36:48.000Z",
  "application": "hbpsm-dashboard",
  "contenu": {
   "type": "seance",
   "seance": {
-   "id": "tableau-de-bord-2026-12-21",
+   "id": "tableau-de-bord-2026-12-22",
    "titre": "Préparer HBC PILAT-2",
-   "date": "2026-12-22",
+   "date": "2026-12-25",
    "equipe": "Seniors garçons",
    "categorieAge": "+18 ans",
    "objectifSeance": "Avant HBC PILAT-2 (journée 8, sam. 9 janv., à l’extérieur). 1) Tenir la deuxième mi-temps [Préparation physique] : Écart de 5,8 en première mi-temps, 2,8 en seconde. Adversaire : 26,0 buts marqués et 30,0 encaissés par match ; à surveiller : n° 9 (4,8 buts/match), n° 2 (2,6 buts/match).",
@@ -18,8 +18,8 @@
    "retour": "",
    "retourEcritLe": "",
    "exercices": [],
-   "creeLe": "2026-12-21T21:39:43.000Z",
-   "modifieLe": "2026-12-21T21:39:43.000Z"
+   "creeLe": "2026-12-22T12:36:48.000Z",
+   "modifieLe": "2026-12-22T12:36:48.000Z"
   }
  }
 }
