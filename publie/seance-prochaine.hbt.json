@@ -1,12 +1,12 @@
 {
  "format": "handball-training",
  "version": 3,
- "exporteLe": "2026-12-23T21:55:09.000Z",
+ "exporteLe": "2026-12-24T12:21:25.000Z",
  "application": "hbpsm-dashboard",
  "contenu": {
   "type": "seance",
   "seance": {
-   "id": "tableau-de-bord-2026-12-23",
+   "id": "tableau-de-bord-2026-12-24",
    "titre": "Préparer HBC PILAT-2",
    "date": "2026-12-25",
    "equipe": "Seniors garçons",
@@ -18,8 +18,8 @@
    "retour": "",
    "retourEcritLe": "",
    "exercices": [],
-   "creeLe": "2026-12-23T21:55:09.000Z",
-   "modifieLe": "2026-12-23T21:55:09.000Z"
+   "creeLe": "2026-12-24T12:21:25.000Z",
+   "modifieLe": "2026-12-24T12:21:25.000Z"
   }
  }
 }
