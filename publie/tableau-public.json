@@ -1,7 +1,7 @@
 {
  "format": "hbpsm-public",
  "v": 1,
- "genere": "2026-12-28 15:09",
+ "genere": "2026-12-29 01:10",
  "club": "HB PAYS DE ST MARCELLIN",
  "club_court": "HBPSM",
  "saison": "2026-2027",
@@ -410,8 +410,8 @@
   "proba": 100,
   "proba_tout": 100,
   "rangs": [
-   58.1,
-   41.5,
+   58.5,
+   41.0,
    0.4,
    0.0,
    0.0,
@@ -442,7 +442,7 @@
     "adversaire": "P16M DIV- SABLONS RHODIA SAINT MAURICE",
     "domicile": true,
     "p_victoire": 88,
-    "enjeu": 2,
+    "enjeu": 3,
     "cle": true,
     "rang_adv": 6
    },
@@ -468,7 +468,7 @@
     "adversaire": "P16M RTE - NORD DROME HANDBALL 2",
     "domicile": true,
     "p_victoire": 93,
-    "enjeu": 2,
+    "enjeu": 4,
     "cle": true,
     "rang_adv": 5
    },
