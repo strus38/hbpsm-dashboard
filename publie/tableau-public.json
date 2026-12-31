@@ -1,7 +1,7 @@
 {
  "format": "hbpsm-public",
  "v": 1,
- "genere": "2026-12-31 14:00",
+ "genere": "2026-12-31 23:38",
  "club": "HB PAYS DE ST MARCELLIN",
  "club_court": "HBPSM",
  "saison": "2026-2027",
@@ -410,10 +410,10 @@
   "proba": 100,
   "proba_tout": 100,
   "rangs": [
-   58.5,
-   41.0,
+   57.8,
+   41.7,
    0.4,
-   0.0,
+   0.1,
    0.0,
    0.0,
    0.0
@@ -437,12 +437,12 @@
     "journee": 9,
     "coupe": null,
     "tour": null,
-    "date": "2027-01-16",
-    "provisoire": true,
+    "date": "2027-01-16T19:00",
+    "provisoire": false,
     "adversaire": "P16M DIV- SABLONS RHODIA SAINT MAURICE",
     "domicile": true,
     "p_victoire": 88,
-    "enjeu": 3,
+    "enjeu": 2,
     "cle": true,
     "rang_adv": 6
    },
@@ -450,8 +450,8 @@
     "journee": 10,
     "coupe": null,
     "tour": null,
-    "date": "2027-01-23",
-    "provisoire": true,
+    "date": "2027-01-23T21:00",
+    "provisoire": false,
     "adversaire": "HBC ST DONAT",
     "domicile": false,
     "p_victoire": 77,
@@ -468,7 +468,7 @@
     "adversaire": "P16M RTE - NORD DROME HANDBALL 2",
     "domicile": true,
     "p_victoire": 93,
-    "enjeu": 4,
+    "enjeu": 3,
     "cle": true,
     "rang_adv": 5
    },
@@ -481,7 +481,7 @@
     "adversaire": "HB TAIN VION TOURNON 2",
     "domicile": true,
     "p_victoire": 75,
-    "enjeu": 1,
+    "enjeu": 2,
     "cle": false,
     "rang_adv": 1
    },
@@ -494,7 +494,7 @@
     "adversaire": "BIEVRE HANDBALL",
     "domicile": false,
     "p_victoire": 76,
-    "enjeu": 1,
+    "enjeu": 2,
     "cle": false,
     "rang_adv": 4
    }
